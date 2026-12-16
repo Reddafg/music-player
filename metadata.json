@@ -1,0 +1,6 @@
+{
+  "name": "Pulse Music",
+  "description": "A modern One UI-inspired Android music player with Media3 playback, equalizer, lyrics, playlists, and audio-reactive visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
